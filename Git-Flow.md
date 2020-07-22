@@ -7,4 +7,4 @@
     1. Merge the PR to `master`
     1. Create a tag on the head of the master branch with `git tag -a '1.0.0' -m 'tag description'` where `1.0.0` is the version (without a 'v' prefix) and `tag description` is a description of the changes in the new tag (Note: make this description meaningful because it will be used to automatically create a new release in Github)
     1. Push the new tag to this repo with `git push origin --tags`
-    1. Wait for build automation to complete and create a new Release from the tag
+    1. Wait for build automation to complete and create a Release and the update the Release details as appropriate
