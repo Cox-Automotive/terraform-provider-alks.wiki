@@ -7,4 +7,4 @@
     1. Merge the PR to `master` and run a `git pull` to update the master branch locally.
     1. Create a tag on the head of the master branch with `git tag -a 'v1.0.0' -m 'tag description'` where `v1.0.0` is the version (with the v prefix), and `tag description` is a description of the changes in the new tag (Note: make this description meaningful because it will be used to automatically create a new release in Github)
     1. Push the new tag to this repo with `git push origin --tags`
-    1. Wait for build automation to complete and publish the Release details as appropriate, then publish.
+    1. Wait for build automation to complete and edit the drafted release details as appropriate, then publish.
