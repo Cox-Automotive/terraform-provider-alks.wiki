@@ -1,4 +1,6 @@
 1.  All new work should be done in a new feature branch either in this repo or in a contributor's personal fork of this repo.
+1.  Be sure to update the `docs/guides/local_installation.md` for any references of the version with the newest, expected version.
+    1. For example, if the current released version is `2.0.0` and you're making a PR expecting to release `2.0.1`, then the `docs/guides/local_installation.md` should reflect this.
 1.  When ready, the contributor should submit a PR from their feature branch (either in this repo or their fork) to the `develop` branch, which then must pass all checks
 1.  Another user should either approve the PR, reject the PR, or request changes
 1.  Then, if the PR was approved, the contributor who submitted the PR should
